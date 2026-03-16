@@ -1,2 +1,0 @@
-# Aiml-devops
-sample program
